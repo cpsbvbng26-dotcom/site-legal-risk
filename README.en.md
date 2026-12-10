@@ -14,6 +14,7 @@ The paper takes the operator's research-side sites and repositories as a case an
 The domains are copyright, designs and trademarks; personal information, including giving the title and text of issues to a language-model vendor abroad; content submitted by others and its removal; statements about people; terms of use and contract terms; accessibility; territorial scope; and risks from the use of a language model.
 The evidence is the operator's policies, the records of legal audits, and the checks that run on every change.
 Each is cited by repository, file, commit or pull request.
+The paper describes the sites as they stood at the commits pinned on 2026-11-23. The consent box has since been removed from the error report forms, and nothing written by anyone other than the operator, whether the title or text of an issue or an email, is given to any language model, even with consent.
 
 - PDF: [paper/site-legal-risk.pdf](paper/site-legal-risk.pdf)
 - Source: [paper/site-legal-risk.tex](paper/site-legal-risk.tex)
