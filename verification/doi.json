@@ -1,0 +1,7 @@
+{
+  "_": "SSRN の DOI の受け取りの記録。番号と日は、cpsbvbng26-dotcom の docs/doi-index.md（2026-12-04 に利用者から受け取り、2026-12-03 UTC に Crossref の API で記録を確かめた）から写した。readme は README を直した日。",
+  "doi": "10.2139/ssrn.7744398",
+  "received": "2026-12-04",
+  "crossref_checked": "2026-12-03",
+  "readme": "2026-12-17"
+}
