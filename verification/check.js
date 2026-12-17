@@ -227,7 +227,8 @@ check('the paper and the text of its PDF name no organisation except the author\
   return bad;
 });
 
-check('the author, licence and disclosure statements are present, and there is no affiliation, self-title, task for the operator or DOI', (F) => {
+const RECEIVED_DOI = '10.2139/ssrn.7744398';
+check('the author, licence and disclosure statements are present, and there is no affiliation, self-title, task for the operator, DOI in the paper, or DOI other than the one received', (F) => {
   const bad = [];
   const t = F.get(TEX) || '';
   const flat = t.replace(/\s+/g, ' ');
@@ -241,7 +242,9 @@ check('the author, licence and disclosure statements are present, and there is n
     if (typeof s !== 'string' || f === 'verification/check.js') continue;
     if (SCHOOL.some((re) => re.test(s))) bad.push(f + ': university name');
     if (TITLES.some((w) => s.toLowerCase().includes(w.toLowerCase()))) bad.push(f + ': self-title or excluded word');
-    if (/^README|^CLAUDE|^paper\/.*\.tex$|^CITATION|^\.zenodo/.test(f) && /\b10\.\d{4,9}\/\S+/.test(s)) bad.push(f + ': a DOI is written before one was received');
+    /* 2026-12-17：SSRN の DOI を 2026-12-04 に受け取った。README と CITATION.cff には、受け取ったこの番号だけを許す。稿（tex）には、固定したので番号を置かない。 */
+    const doiText = /^README|^CITATION/.test(f) ? s.split(RECEIVED_DOI).join('') : s;
+    if (/^README|^CLAUDE|^paper\/.*\.tex$|^CITATION|^\.zenodo/.test(f) && /\b10\.\d{4,9}\/\S+/.test(doiText)) bad.push(f + ': a DOI is written that was not received, or a DOI is in the paper');
     if (/^README|^paper\/.*\.tex$/.test(f)) for (const w of TASKS) if (s.includes(w)) bad.push(f + ': gives the operator a task (' + w + ')');
   }
   const cff = F.get('CITATION.cff') || '';
