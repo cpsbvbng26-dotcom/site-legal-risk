@@ -1,6 +1,6 @@
 # Legal Risk Management by Domain for Website Operation in the Age of AI
 
-Last updated: 2026-11-23 (Japan time).
+Last updated: 2026-12-17 (Japan time).
 
 Japanese: [README.md](README.md).
 
@@ -35,8 +35,10 @@ The paper names no organisation other than those the author founded.
 
 Submission to SSRN is made from the operator's account.
 Claude has no access to that account.
-No DOI has been received.
-Until one is received, no number is written here or in the paper.
+The DOI is [`10.2139/ssrn.7744398`](https://doi.org/10.2139/ssrn.7744398).
+It was received from the operator on 2026-12-04 (Japan time).
+The Crossref record was checked through its API on 2026-12-03; its title matches the paper and the author carries an ORCID iD.
+The paper itself (the source and PDF in `paper/`) does not carry the number, because it was fixed on 2026-11-23 and is not changed.
 
 ## Statements
 

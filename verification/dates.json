@@ -7,6 +7,9 @@
     "2026-11-13": { "evidence": "audit-17-date" },
     "2026-11-22": { "evidence": "sx-not-offered" },
     "2026-11-26": { "evidence": "sx-not-offered" },
-    "2026-11-23": { "local": "verification/statutes.json", "field": "fetched" }
+    "2026-11-23": { "local": "verification/statutes.json", "field": "fetched" },
+    "2026-12-03": { "local": "verification/doi.json", "field": "crossref_checked" },
+    "2026-12-04": { "local": "verification/doi.json", "field": "received" },
+    "2026-12-17": { "local": "verification/doi.json", "field": "readme" }
   }
 }
